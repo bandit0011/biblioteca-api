@@ -1,0 +1,21 @@
+// PrestamoDTO.java
+package com.biblioteca.biblioteca_api.dto;
+
+import java.time.LocalDate;
+
+public class PrestamoDTO {
+    private Long id;
+    private String libroTitulo;
+    private LocalDate fechaPrestamo;
+    private LocalDate fechaDevolucion;
+
+    // Getters y Setters
+    public Long getId() { return id; }
+    public void setId(Long id) { this.id = id; }
+    public String getLibroTitulo() { return libroTitulo; }
+    public void setLibroTitulo(String libroTitulo) { this.libroTitulo = libroTitulo; }
+    public LocalDate getFechaPrestamo() { return fechaPrestamo; }
+    public void setFechaPrestamo(LocalDate fechaPrestamo) { this.fechaPrestamo = fechaPrestamo; }
+    public LocalDate getFechaDevolucion() { return fechaDevolucion; }
+    public void setFechaDevolucion(LocalDate fechaDevolucion) { this.fechaDevolucion = fechaDevolucion; }
+}
